@@ -1,6 +1,10 @@
 ## EX3 Implementation of GSP Algorithm In Python
 ### NAME: DILLIGANESAN K
 ### REG NO: 212224100014
+## EX3 Implementation of GSP Algorithm In Python
+### NAME: NIKSHITHA G
+### REG NO: 212223110031
+### DATE: 21.11.2026
 ### AIM: 
 To implement GSP Algorithm In Python.
 ### Description:
